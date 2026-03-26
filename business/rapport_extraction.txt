@@ -1,0 +1,40 @@
+
+======================================================================
+RAPPORT D'EXTRACTION - MALADIES ANIMALES (VERSION OPTIMISÉE)
+======================================================================
+
+📊 PERFORMANCE
+   URLs analysées: 48
+   Articles extraits: 31
+   Taux de succès: 64.6%
+
+🌍 DISTRIBUTION GÉOGRAPHIQUE
+   Ontario: 8 articles
+   France: 7 articles
+   Colorado: 5 articles
+   États-unis: 4 articles
+   Alberta: 2 articles
+   Texas: 1 articles
+   Illinois: 1 articles
+   Tunisie: 1 articles
+   Royaume-uni: 1 articles
+   Non spécifié: 1 articles
+
+🏥 MALADIES DÉTECTÉES
+   grippe aviaire: 7 articles
+   rhinopneumonie: 3 articles
+   fièvre aphteuse: 2 articles
+   fièvre hémorragique de crimée-congo: 2 articles
+   virus du nil occidental: 2 articles
+   maladie hémorragique épizootique: 1 articles
+   variole du singe: 1 articles
+   adénite équine: 1 articles
+   salmonellose: 1 articles
+   rage: 1 articles
+
+✅ DONNÉES GÉNÉRÉES
+   Fichier: dataset_news_complet.csv
+   Articles: 31
+   Colonnes: 16
+   Date: 17/12/2025 14:45
+======================================================================
